@@ -19,3 +19,4 @@ Data | `D:\ms sql server express\database_directory`
 Transaktiologi | `D:\ms sql server express\database_directory_log`
 Varmuuskopio | `D:\ms sql server express\backup_directory`
 
+Asennuksen jälkeen tehdään palomuurisääntö, joka sallii liikenteen TCP-portiin 1433 kaikista verkoista (toimialue, yksityiset ja julkiset verkot).
