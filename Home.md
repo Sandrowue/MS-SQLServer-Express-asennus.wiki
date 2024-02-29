@@ -11,3 +11,5 @@ Tietokantapalvelimen komponentit käyttävät oletuspalvelutilejä (service acco
 
 Aakkostusasetus on `Finnish_Swedish_CI_AS`
 
+SQL Server Administrator tunnus `sa` aktivoitu, salasana `helenium`
+
