@@ -2,3 +2,5 @@
 **SQL Server Express** asennus tehdään lataamalla asennusmediat osoitteesta
 https://www.microsoft.com/en-us/sql-server/sql-server-downloads ja valitsemalla vaihtoehdoksi
 SQL Server Express kohdasta Specialized Editions.
+
+Asennushakemisto: `C:\Program Files\Microsoft SQL Server\`
