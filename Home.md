@@ -4,3 +4,4 @@ https://www.microsoft.com/en-us/sql-server/sql-server-downloads ja valitsemalla 
 SQL Server Express kohdasta Specialized Editions.
 
 Asennushakemisto: `C:\Program Files\Microsoft SQL Server\`
+Asennuskerran (instance) nimi: `SQLExpress`
