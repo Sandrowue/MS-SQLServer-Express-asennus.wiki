@@ -7,5 +7,5 @@ Asennushakemisto: `C:\Program Files\Microsoft SQL Server\`
 
 Asennuskerran (instance) nimi: `SQLExpress`, ID: `SQLEXPRESS`
 
-Tietokantapalvelimen komponentit käyttävät oletuspalvelutilejä (service account)
+Tietokantapalvelimen komponentit käyttävät oletuspalvelutilejä (service account).
 
