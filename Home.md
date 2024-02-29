@@ -9,3 +9,5 @@ Asennuskerran (instance) nimi: `SQLExpress`, ID: `SQLEXPRESS`
 
 Tietokantapalvelimen komponentit käyttävät oletuspalvelutilejä (service account).
 
+Aakkostusasetus on `Finnish_Swedish_CI_AS`
+
