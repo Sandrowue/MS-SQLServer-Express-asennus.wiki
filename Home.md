@@ -13,3 +13,9 @@ Aakkostusasetus on `Finnish_Swedish_CI_AS`
 
 SQL Server Administrator tunnus `sa` aktivoitu, salasana `helenium`
 
+| Hakemisto | Polku |
+| --- | --- |
+Data | `D:\ms sql server express\database_directory`
+Transaktiologi | `D:\ms sql server express\database_directory_log`
+Varmuuskopio | `D:\ms sql server express\backup_directory`
+
