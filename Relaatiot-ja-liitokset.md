@@ -96,3 +96,10 @@ INNER JOIN Liittymatyyppi ON Liittyma.LiittymatyyppiID = Liittymatyyppi.Liittyma
 
 ## Vasen ja oikea ulkoliitos
 Sisäliitos näyttää vain ne rivit, joissa vestinkenttien arvot ovat samat. Jos tarvitaan luettelo kaikista työntekijöistä ja heidän numeroistaan, myös puhelittomista se tehtään seuraavasti:
+
+```sql
+-- Vasen ulkoliitos
+SELECT Sukunimi, Etunimi, Puhelinnumero 
+FROM Tyontekija LEFT JOIN Liittyma ON Tyontekija.TyontekijaID = Liittyma.TyontekijaID
+```
+SQL Server tukee muotoa `LEFT JOIN`, jolloin `OUTER` sanan voi jättää pois.
