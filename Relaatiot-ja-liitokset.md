@@ -84,6 +84,7 @@ SELECT Sukunimi, Etunimi, Puhelinnumero
 FROM Tyontekija INNER JOIN Liittyma ON Tyontekija.TyontekijaID = Liittyma.TyontekijaID;
 ```
 
+Taulujen määrää voi haluttaessa kasvattaa määrittelemäällä lisää liitosehtoja.
 kolmen taulun rakenne:
 ```sql
 -- Sisäliitos kolmen taulujen välillä
