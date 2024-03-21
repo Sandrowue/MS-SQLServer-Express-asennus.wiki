@@ -58,10 +58,18 @@ Relaatiot vaikuttavat tietojen syöttöön, päivittämiseen ja poistamiseen. Va
 
 * Sisäliitos (INNER JOIN) -> tulee oletuksena perus-viiteavain-parista
 * Ristiliitos (CROSS JOIN) -> ehdot puuttuvat kokonaan, kaikki mahdollist kombinaatiot
-* Vasen ulkoliitos (LEFT OUTER JOIN)
+* Vasen ulkoliitos (LEFT OUTER JOIN) 
 * Oikea ulkoliitos (RIGHT OUTER JOIN)
 * Täydellinen ulkoliitos (FULL OUTER JOIN)
 * Luonnollinen liitos (NATURAL JOIN)
 
 Liitokset voidaan korvata oikean tulosjoukon (Result set) saamiseksi korvat myös spivilla
 WHERE-ehdoilla, muuta liitoksia käyttämällä saadaan parempi suorituskyky.
+
+## Ristiliitos
+Jos liitosehdot tai WHERE-ehtoja ei määritellä saadaan ristiliitos, jossa on taulujen rivimäärien tulon verran tietoja.
+
+```sql
+-- Liitosehto puuttuu -> CROSS JOIN
+SELECT Sukunimi, Etunimi, Puhelinnumero 
+FROM Tyontekija, Liittyma```
