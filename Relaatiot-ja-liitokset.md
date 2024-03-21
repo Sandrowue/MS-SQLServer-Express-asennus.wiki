@@ -11,3 +11,6 @@ Taulujen välisiä relaatioita on esim. seuraavat:
 
 Yllä olevassa kuvassa on yksi-meneen relaatio `Työntekijä`-taulun j `Liittymä`-taulun välillä. Pallo tarkoittaa nollaa, pysyviiva yhtä ja haarukka monta. Relaation tyyppi luetaan "yhellä työntekijällä on nolla, yksi tai monta liittymää". Kuvassa on standardoitu esitystapa. Useimmat tietokannan hallintajärjestelmät esittävät tämän eri tavalla, esim. SQL Server näyttää relaation muodossa:
 
+![kuva](https://github.com/Sandrowue/MS-SQLServer-Express-asennus/assets/71585959/5bfc501a-1b76-498f-ab21-c208e9fb6f1d)
+
+Avain kuvaa yhtä ja äärettömän
