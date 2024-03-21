@@ -74,3 +74,6 @@ Jos liitosehdot tai WHERE-ehtoja ei määritellä saadaan ristiliitos, jossa on 
 SELECT Sukunimi, Etunimi, Puhelinnumero 
 FROM Tyontekija, Liittyma
 ```
+
+## Sisäliitos
+Yleisin tyyppi, haluamme tiedot kaikista työntekijöistä, joille on merkitty puhelinnumero `Liittymä`-tauluun.
