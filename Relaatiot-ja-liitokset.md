@@ -9,4 +9,5 @@ Taulujen välisiä relaatioita on esim. seuraavat:
 
 ![javaw_U9TW08eiTx](https://github.com/Sandrowue/MS-SQLServer-Express-asennus/assets/71585959/87ebb28d-19b1-46c9-acb3-a5961e3d7589)
 
+Yllä olevassa kuvassa on yksi-meneen relaatio `Työntekijä`-taulun j `Liittymä`-taulun välillä. Pallo tarkoittaa nollaa, pysyviiva yhtä ja haarukka monta. Relaation tyyppi luetaan "yhellä työntekijällä on nolla, yksi tai monta liittymää". Kuvassa on standardoitu esitystapa. Useimmat tietokannan hallintajärjestelmät esittävät tämän eri tavalla, esim. SQL Server näyttää relaation muodossa:
 
