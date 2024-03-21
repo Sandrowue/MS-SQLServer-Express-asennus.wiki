@@ -106,3 +106,10 @@ SQL Server tukee muotoa `LEFT JOIN`, jolloin `OUTER` sanan voi jättää pois. K
 
 ## Luonnollinen liitos
 SQL Server ei tue luonnollist liitosta. Joissakin muissa SQL-murteissa (esim. PostgreSQL) se on tuettu. Jos tauluissa on saman nimisiä sarakkeita, niistä tulee automaattisesti sisäliitosta vastaava ehto.
+
+```sql
+SELECT Sukunimi, Etunimi, Puhelinnumero
+FROM Tyontekija NATURAL JOIN Liittyma
+```
+
+Luonnollisen liittymän käyttämistä pidetään yleisesti huonona ohjelmointitapana.
