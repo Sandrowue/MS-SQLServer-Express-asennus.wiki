@@ -29,4 +29,7 @@ Yhdistämisen jälkeen tilanne on tämä:
 
 ![kuva](https://github.com/Sandrowue/MS-SQLServer-Express-asennus/assets/71585959/3a972e78-0cad-45bb-99c8-24bf6fdd7acf)
 
+## Monta-moneen-relaatio
+Monta-moneen relaatiot ovat mahdollisia ja jopa sallittua monissa SQL-toteutuksissa. Hyvä tapa on kuitenkin hankkiutua niistä eroon purkamalla relaatio kahdeksi yksi moneen relaatioksi. Esimerkissä työntekijällä voi olla monta puhelinta, mutta yhtä puhelinta ei voi käyttää useampi henkilö.
+
 
