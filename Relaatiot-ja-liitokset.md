@@ -72,7 +72,7 @@ Jos liitosehdot tai WHERE-ehtoja ei määritellä saadaan ristiliitos, jossa on 
 ```sql
 -- Liitosehto puuttuu -> CROSS JOIN
 SELECT Sukunimi, Etunimi, Puhelinnumero 
-FROM Tyontekija, Liittyma
+FROM Tyontekija, Liittyma;
 ```
 
 ## Sisäliitos
@@ -81,5 +81,13 @@ Yleisin tyyppi, haluamme tiedot kaikista työntekijöistä, joille on merkitty p
 ```sql
 -- Sisäliitos taulujen välillä
 SELECT Sukunimi, Etunimi, Puhelinnumero 
-FROM Tyontekija INNER JOIN Liittyma ON Tyontekija.TyontekijaID = Liittyma.TyontekijaID
+FROM Tyontekija INNER JOIN Liittyma ON Tyontekija.TyontekijaID = Liittyma.TyontekijaID;
+```
+
+kolmen taulun rakenne:
+```sql
+-- Sisäliitos kolmen taulujen välillä
+SELECT Sukunimi, Etunimi, Puhelinnumero, Liittymatyyppiteksti 
+FROM Tyontekija INNER JOIN Liittyma ON Tyontekija.TyontekijaID = Liittyma.TyontekijaID 
+INNER JOIN Liittymatyyppi ON Liittyma.LiittymatyyppiID = Liittymatyyppi.LiittymatyyppiID;
 ```
