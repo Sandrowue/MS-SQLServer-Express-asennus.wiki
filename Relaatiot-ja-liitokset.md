@@ -3,6 +3,7 @@ Termiltä relaatio tarkoitetaan kaikkea tietokannan sisäistä rakennetta. Useim
 
 Taulujen välisiä relaatioita on esim. seuraavat:
 
-* Yksi-yhteen
-* Yksi-moneen
-* Monta-moneen
+* Yksi-yhteen -> usein turha, taulut voidaan yhdistää yhdeksi tauluksi
+* Yksi-moneen -> tavoite
+* Monta-moneen -> puretaan välittävän käsitteen (taulun) avulla kahdeksi yksi-moneen-relaatioksi
+
