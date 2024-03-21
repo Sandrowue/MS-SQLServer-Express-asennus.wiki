@@ -72,4 +72,5 @@ Jos liitosehdot tai WHERE-ehtoja ei määritellä saadaan ristiliitos, jossa on 
 ```sql
 -- Liitosehto puuttuu -> CROSS JOIN
 SELECT Sukunimi, Etunimi, Puhelinnumero 
-FROM Tyontekija, Liittyma```
+FROM Tyontekija, Liittyma
+```
