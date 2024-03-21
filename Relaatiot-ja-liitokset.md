@@ -102,4 +102,7 @@ Sisäliitos näyttää vain ne rivit, joissa vestinkenttien arvot ovat samat. Jo
 SELECT Sukunimi, Etunimi, Puhelinnumero 
 FROM Tyontekija LEFT JOIN Liittyma ON Tyontekija.TyontekijaID = Liittyma.TyontekijaID
 ```
-SQL Server tukee muotoa `LEFT JOIN`, jolloin `OUTER` sanan voi jättää pois.
+SQL Server tukee muotoa `LEFT JOIN`, jolloin `OUTER` sanan voi jättää pois. Koska koodissa `Työntekijä`-taulu on `Liittymä`-taulun vasemmalla pulella, käytetään `LEFT JOIN` -liitosta.
+
+## Luonnollinen liitos
+SQL Server ei tue luonnollist liitosta. Joissakin muissa SQL-murteissa (esim. PostgreSQL) se on tuettu. Jos tauluissa on saman nimisiä sarakkeita, niistä tulee automaattisesti sisäliitosta vastaava ehto.
