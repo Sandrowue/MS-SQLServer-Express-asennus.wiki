@@ -42,3 +42,11 @@ Taulussa tiedot ovat viiteavaimia, jolloin alkuperäisten taulujen perusavainrak
 
 ## Viite-eheys
 Relaatioiden avulla on tarkoitus ylläpitää tietojen oikeellisuutta eli viite-eheyttä (referential integrity) tietokannassa. Perusavain-viiteavain-pari estää sellaisen tiedon käyttämisen viiteavaimena, jota ei löyty perusavaimen taulusta. Tämä on terkeää tietoja syötetttäessä (INSERT). Paivitystä (UPDATE) ja poisoja verten voidaan tehdä lisäasetuksia, joiden avulla perusavaimen muutos tai poisto päivittyy automaattisesti viiteavaimeen.
+
+![kuva](https://github.com/Sandrowue/MS-SQLServer-Express-asennus/assets/71585959/cfdd8b2a-1bc8-4596-b2bc-0c5e1334b8f9)
+
+* `Cascade`: (vyörytys): perusavaimen muutokset vaikuttavat viiteavaimeen
+* `No Action`: viiteavain jää ennalleen
+* `Restrict`: Jos tietoa on käytetty viiteavaimena, sitä ei voi muuttaa tai poistaa
+* `Set Null`: Poistetaan viiteavaimen arvo asettamalla se tyhjäksi
+* `Set Default`: Asetetaan viiteavaimen arvoksi sille määritelty oletusarvao
