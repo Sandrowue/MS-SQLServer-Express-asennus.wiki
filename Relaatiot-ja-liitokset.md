@@ -85,10 +85,14 @@ FROM Tyontekija INNER JOIN Liittyma ON Tyontekija.TyontekijaID = Liittyma.Tyonte
 ```
 
 Taulujen määrää voi haluttaessa kasvattaa määrittelemäällä lisää liitosehtoja.
-kolmen taulun rakenne:
+
+Kolmen taulun rakenne:
 ```sql
 -- Sisäliitos kolmen taulujen välillä
 SELECT Sukunimi, Etunimi, Puhelinnumero, Liittymatyyppiteksti 
 FROM Tyontekija INNER JOIN Liittyma ON Tyontekija.TyontekijaID = Liittyma.TyontekijaID 
 INNER JOIN Liittymatyyppi ON Liittyma.LiittymatyyppiID = Liittymatyyppi.LiittymatyyppiID;
 ```
+
+## Vasen ja oikea ulkoliitos
+Sisäliitos näyttää vain ne rivit, joissa vestinkenttien arvot ovat samat. Jos tarvitaan luettelo kaikista työntekijöistä ja heidän numeroistaan, myös puhelittomista se tehtään seuraavasti:
