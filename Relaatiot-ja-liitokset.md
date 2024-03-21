@@ -50,3 +50,8 @@ Relaatioiden avulla on tarkoitus ylläpitää tietojen oikeellisuutta eli viite-
 * `Restrict`: Jos tietoa on käytetty viiteavaimena, sitä ei voi muuttaa tai poistaa
 * `Set Null`: Poistetaan viiteavaimen arvo asettamalla se tyhjäksi
 * `Set Default`: Asetetaan viiteavaimen arvoksi sille määritelty oletusarvao
+
+Taulun tietojen pakollisuus vaikuttaa oleellisesti siihen, mitä vaihtoehtoja voi valita.
+
+# Liitosehdot
+Relaatiot vaikuttavat tietojen syöttöön, päivittämiseen ja poistamiseen. Vastaavasti tietojen hakemiseen (SELECT) halutaan vaikuttaa määrittelemällä liitosehtoja (JOIN). SQL Server luo liitosehtoja automaattisesti relaatioiden perusteella helpottaen ohjelmoijan työtä. Muissa tietokannan hallintajärjestelmissä näin ei tehdä, vaan ohjelmoija joutuu määrittelemään liitosehdot käsin.
