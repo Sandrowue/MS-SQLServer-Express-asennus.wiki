@@ -25,4 +25,8 @@ Seuraavassa esimerkissä yhdellä työntekijälle on yksi työnimike. Relaatio o
 
 ![javaw_jaQFZncDGr](https://github.com/Sandrowue/MS-SQLServer-Express-asennus/assets/71585959/042b0a3c-d957-4bb0-a159-8f2f3e331d65)
 
+Yhdistämisen jälkeen tilanne on tämä:
+
+![kuva](https://github.com/Sandrowue/MS-SQLServer-Express-asennus/assets/71585959/3a972e78-0cad-45bb-99c8-24bf6fdd7acf)
+
 
