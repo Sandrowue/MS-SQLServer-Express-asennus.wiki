@@ -13,6 +13,11 @@ Yllä olevassa kuvassa on yksi-meneen relaatio `Työntekijä`-taulun j `Liittym�
 
 ![kuva](https://github.com/Sandrowue/MS-SQLServer-Express-asennus/assets/71585959/5bfc501a-1b76-498f-ab21-c208e9fb6f1d)
 
+Yhdistämisen jälkeen
+
+![kuva](https://github.com/Sandrowue/MS-SQLServer-Express-asennus/assets/71585959/be3c62f8-7daf-47e5-8601-e127393cfa05)
+
+
 Avain kuvaa yhtä ja äärettömän merkillä monta.
 
 ## Yksi-yhteen relaatio
