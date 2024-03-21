@@ -13,4 +13,4 @@ Yllä olevassa kuvassa on yksi-meneen relaatio `Työntekijä`-taulun j `Liittym�
 
 ![kuva](https://github.com/Sandrowue/MS-SQLServer-Express-asennus/assets/71585959/5bfc501a-1b76-498f-ab21-c208e9fb6f1d)
 
-Avain kuvaa yhtä ja äärettömän merkiki monta.
+Avain kuvaa yhtä ja äärettömän merkillä monta.
