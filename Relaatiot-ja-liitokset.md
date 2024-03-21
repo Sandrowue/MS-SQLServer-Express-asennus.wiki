@@ -39,3 +39,6 @@ Kuvassa on määritelty monta-moneen liitos. Todellisuudessa samaa puhelinnumero
 ![kuva](https://github.com/Sandrowue/MS-SQLServer-Express-asennus/assets/71585959/a1aa0ea6-867a-4016-8869-19b2e92f50f1)
 
 Taulussa tiedot ovat viiteavaimia, jolloin alkuperäisten taulujen perusavainrakennetta ei tarvinnut muuttaa. Jos tauluissa on jo syötettyjä tietoja, perusavainmuutokset eivät yleensä enää onnistu.
+
+## Viite-eheys
+Relaatioiden avulla on tarkoitus ylläpitää tietojen oikeellisuutta eli viite-eheyttä (referential integrity) tietokannassa. Perusavain-viiteavain-pari estää sellaisen tiedon käyttämisen viiteavaimena, jota ei löyty perusavaimen taulusta. Tämä on terkeää tietoja syötetttäessä (INSERT). Paivitystä (UPDATE) ja poisoja verten voidaan tehdä lisäasetuksia, joiden avulla perusavaimen muutos tai poisto päivittyy automaattisesti viiteavaimeen.
